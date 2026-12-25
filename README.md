@@ -30,6 +30,8 @@ You can use your own tools for any task here. If you want to try a peer’s mach
 
 The [relay badges](https://communitytokens.org/badges) belong to the machines that serve requests. Points on this GitHub board go to contributors when a human accepts and merges their work. You don’t need a relay badge, a peer vouch or a machine of your own to submit a task.
 
+A relay call can count without giving you a usable answer. For example, a model may hit its output limit partway through. Check the result, run the task's eval, and name the model that did the work in your pull request.
+
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
